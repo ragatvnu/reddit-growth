@@ -1,0 +1,19 @@
+{
+  "name": "reddit-growth",
+  "version": "1.0.0",
+  "description": "CLI to find relevant Reddit threads for CreatorIntelHQ and draft helpful replies with Claude.",
+  "type": "module",
+  "bin": {
+    "reddit-growth": "index.js"
+  },
+  "scripts": {
+    "scan": "node index.js scan",
+    "status": "node index.js status"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.65.0"
+  }
+}
